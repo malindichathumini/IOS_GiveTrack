@@ -6,23 +6,124 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		76B81CC72F7A4B10006E7E0A /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 76B81CC62F7A4B10006E7E0A /* FirebaseAuth */; };
+		76B81CC92F7A4B1C006E7E0A /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 76B81CC82F7A4B1C006E7E0A /* FirebaseAnalytics */; };
+		76B81CCB2F7A4B25006E7E0A /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 76B81CCA2F7A4B25006E7E0A /* FirebaseFirestore */; };
+		76B81CCD2F7A4B2C006E7E0A /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 76B81CCC2F7A4B2C006E7E0A /* FirebaseMessaging */; };
+		76B81CCF2F7A4B46006E7E0A /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 76B81CCE2F7A4B46006E7E0A /* FirebaseStorage */; };
+		76F0498F2F820BF900DC34FD /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 76F0498E2F820BF900DC34FD /* WidgetKit.framework */; };
+		76F049912F820BF900DC34FD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 76F049902F820BF900DC34FD /* SwiftUI.framework */; };
+		76F0499E2F820BFB00DC34FD /* GiveTrackWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 76F0498D2F820BF900DC34FD /* GiveTrackWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		13546F852FA7498100D99D5F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 76B81C3A2F7A2E4B006E7E0A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76B81C412F7A2E4B006E7E0A;
+			remoteInfo = IOS_GiveTrack;
+		};
+		76F0499C2F820BFB00DC34FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 76B81C3A2F7A2E4B006E7E0A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 76F0498C2F820BF900DC34FD;
+			remoteInfo = GiveTrackWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		76F0499F2F820BFB00DC34FD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				76F0499E2F820BFB00DC34FD /* GiveTrackWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		13546F812FA7498100D99D5F /* IOS_GiveTrackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IOS_GiveTrackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		76B81C422F7A2E4B006E7E0A /* IOS_GiveTrack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IOS_GiveTrack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76F0498D2F820BF900DC34FD /* GiveTrackWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = GiveTrackWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		76F0498E2F820BF900DC34FD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		76F049902F820BF900DC34FD /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		76F049A42F820CC800DC34FD /* GiveTrackWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GiveTrackWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		76F049A32F820BFB00DC34FD /* Exceptions for "GiveTrackWidget" folder in "GiveTrackWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 76F0498C2F820BF900DC34FD /* GiveTrackWidgetExtension */;
+		};
+		76F049D62F821E6000DC34FD /* Exceptions for "IOS_GiveTrack" folder in "GiveTrackWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Services/GiveTrackActivityAttributes.swift,
+			);
+			target = 76F0498C2F820BF900DC34FD /* GiveTrackWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		13546F822FA7498100D99D5F /* IOS_GiveTrackTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = IOS_GiveTrackTests;
+			sourceTree = "<group>";
+		};
 		76B81C442F7A2E4B006E7E0A /* IOS_GiveTrack */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				76F049D62F821E6000DC34FD /* Exceptions for "IOS_GiveTrack" folder in "GiveTrackWidgetExtension" target */,
+			);
 			path = IOS_GiveTrack;
+			sourceTree = "<group>";
+		};
+		76F049922F820BF900DC34FD /* GiveTrackWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				76F049A32F820BFB00DC34FD /* Exceptions for "GiveTrackWidget" folder in "GiveTrackWidgetExtension" target */,
+			);
+			path = GiveTrackWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		13546F7E2FA7498100D99D5F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		76B81C3F2F7A2E4B006E7E0A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				76B81CCD2F7A4B2C006E7E0A /* FirebaseMessaging in Frameworks */,
+				76B81CC92F7A4B1C006E7E0A /* FirebaseAnalytics in Frameworks */,
+				76B81CC72F7A4B10006E7E0A /* FirebaseAuth in Frameworks */,
+				76B81CCF2F7A4B46006E7E0A /* FirebaseStorage in Frameworks */,
+				76B81CCB2F7A4B25006E7E0A /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76F0498A2F820BF900DC34FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				76F049912F820BF900DC34FD /* SwiftUI.framework in Frameworks */,
+				76F0498F2F820BF900DC34FD /* WidgetKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +133,11 @@
 		76B81C392F7A2E4B006E7E0A = {
 			isa = PBXGroup;
 			children = (
+				76F049A42F820CC800DC34FD /* GiveTrackWidgetExtension.entitlements */,
 				76B81C442F7A2E4B006E7E0A /* IOS_GiveTrack */,
+				76F049922F820BF900DC34FD /* GiveTrackWidget */,
+				13546F822FA7498100D99D5F /* IOS_GiveTrackTests */,
+				76B81CC52F7A4B10006E7E0A /* Frameworks */,
 				76B81C432F7A2E4B006E7E0A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,13 +146,47 @@
 			isa = PBXGroup;
 			children = (
 				76B81C422F7A2E4B006E7E0A /* IOS_GiveTrack.app */,
+				76F0498D2F820BF900DC34FD /* GiveTrackWidgetExtension.appex */,
+				13546F812FA7498100D99D5F /* IOS_GiveTrackTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		76B81CC52F7A4B10006E7E0A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				76F0498E2F820BF900DC34FD /* WidgetKit.framework */,
+				76F049902F820BF900DC34FD /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		13546F802FA7498100D99D5F /* IOS_GiveTrackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13546F872FA7498100D99D5F /* Build configuration list for PBXNativeTarget "IOS_GiveTrackTests" */;
+			buildPhases = (
+				13546F7D2FA7498100D99D5F /* Sources */,
+				13546F7E2FA7498100D99D5F /* Frameworks */,
+				13546F7F2FA7498100D99D5F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				13546F862FA7498100D99D5F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				13546F822FA7498100D99D5F /* IOS_GiveTrackTests */,
+			);
+			name = IOS_GiveTrackTests;
+			packageProductDependencies = (
+			);
+			productName = IOS_GiveTrackTests;
+			productReference = 13546F812FA7498100D99D5F /* IOS_GiveTrackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		76B81C412F7A2E4B006E7E0A /* IOS_GiveTrack */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 76B81C4D2F7A2E4F006E7E0A /* Build configuration list for PBXNativeTarget "IOS_GiveTrack" */;
@@ -55,20 +194,49 @@
 				76B81C3E2F7A2E4B006E7E0A /* Sources */,
 				76B81C3F2F7A2E4B006E7E0A /* Frameworks */,
 				76B81C402F7A2E4B006E7E0A /* Resources */,
+				76F0499F2F820BFB00DC34FD /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				76F0499D2F820BFB00DC34FD /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				76B81C442F7A2E4B006E7E0A /* IOS_GiveTrack */,
 			);
 			name = IOS_GiveTrack;
 			packageProductDependencies = (
+				76B81CC62F7A4B10006E7E0A /* FirebaseAuth */,
+				76B81CC82F7A4B1C006E7E0A /* FirebaseAnalytics */,
+				76B81CCA2F7A4B25006E7E0A /* FirebaseFirestore */,
+				76B81CCC2F7A4B2C006E7E0A /* FirebaseMessaging */,
+				76B81CCE2F7A4B46006E7E0A /* FirebaseStorage */,
 			);
 			productName = IOS_GiveTrack;
 			productReference = 76B81C422F7A2E4B006E7E0A /* IOS_GiveTrack.app */;
 			productType = "com.apple.product-type.application";
+		};
+		76F0498C2F820BF900DC34FD /* GiveTrackWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76F049A22F820BFB00DC34FD /* Build configuration list for PBXNativeTarget "GiveTrackWidgetExtension" */;
+			buildPhases = (
+				76F049892F820BF900DC34FD /* Sources */,
+				76F0498A2F820BF900DC34FD /* Frameworks */,
+				76F0498B2F820BF900DC34FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				76F049922F820BF900DC34FD /* GiveTrackWidget */,
+			);
+			name = GiveTrackWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = GiveTrackWidgetExtension;
+			productReference = 76F0498D2F820BF900DC34FD /* GiveTrackWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -80,8 +248,16 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
+					13546F802FA7498100D99D5F = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 76B81C412F7A2E4B006E7E0A;
+					};
 					76B81C412F7A2E4B006E7E0A = {
 						CreatedOnToolsVersion = 26.2;
+					};
+					76F0498C2F820BF900DC34FD = {
+						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
 					};
 				};
 			};
@@ -94,18 +270,37 @@
 			);
 			mainGroup = 76B81C392F7A2E4B006E7E0A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 76B81C432F7A2E4B006E7E0A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				76B81C412F7A2E4B006E7E0A /* IOS_GiveTrack */,
+				76F0498C2F820BF900DC34FD /* GiveTrackWidgetExtension */,
+				13546F802FA7498100D99D5F /* IOS_GiveTrackTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		13546F7F2FA7498100D99D5F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		76B81C402F7A2E4B006E7E0A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76F0498B2F820BF900DC34FD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +310,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		13546F7D2FA7498100D99D5F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		76B81C3E2F7A2E4B006E7E0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76F049892F820BF900DC34FD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -124,7 +333,60 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		13546F862FA7498100D99D5F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 76B81C412F7A2E4B006E7E0A /* IOS_GiveTrack */;
+			targetProxy = 13546F852FA7498100D99D5F /* PBXContainerItemProxy */;
+		};
+		76F0499D2F820BFB00DC34FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 76F0498C2F820BF900DC34FD /* GiveTrackWidgetExtension */;
+			targetProxy = 76F0499C2F820BFB00DC34FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		13546F882FA7498100D99D5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nibm.IOS-GiveTrackTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOS_GiveTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOS_GiveTrack";
+			};
+			name = Debug;
+		};
+		13546F892FA7498100D99D5F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nibm.IOS-GiveTrackTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/IOS_GiveTrack.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/IOS_GiveTrack";
+			};
+			name = Release;
+		};
 		76B81C4B2F7A2E4F006E7E0A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -249,10 +511,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IOS_GiveTrack/IOS_GiveTrack.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "IOS-GiveTrack-Info.plist";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "GiveTrack needs calendar access to save donation reminders and event dates\n";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "GiveTrack uses Face ID to sign";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -280,10 +547,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = IOS_GiveTrack/IOS_GiveTrack.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "IOS-GiveTrack-Info.plist";
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "GiveTrack needs calendar access to save donation reminders and event dates\n";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "GiveTrack uses Face ID to sign";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -306,9 +578,85 @@
 			};
 			name = Release;
 		};
+		76F049A02F820BFB00DC34FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = GiveTrackWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GiveTrackWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GiveTrackWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-58.IOS-GiveTrack.GiveTrackWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		76F049A12F820BFB00DC34FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = GiveTrackWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GiveTrackWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = GiveTrackWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-58.IOS-GiveTrack.GiveTrackWidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		13546F872FA7498100D99D5F /* Build configuration list for PBXNativeTarget "IOS_GiveTrackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13546F882FA7498100D99D5F /* Debug */,
+				13546F892FA7498100D99D5F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		76B81C3D2F7A2E4B006E7E0A /* Build configuration list for PBXProject "IOS_GiveTrack" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -327,7 +675,55 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		76F049A22F820BFB00DC34FD /* Build configuration list for PBXNativeTarget "GiveTrackWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76F049A02F820BFB00DC34FD /* Debug */,
+				76F049A12F820BFB00DC34FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		76B81CC62F7A4B10006E7E0A /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		76B81CC82F7A4B1C006E7E0A /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		76B81CCA2F7A4B25006E7E0A /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		76B81CCC2F7A4B2C006E7E0A /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		76B81CCE2F7A4B46006E7E0A /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 76B81CC42F7A4ACD006E7E0A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 76B81C3A2F7A2E4B006E7E0A /* Project object */;
 }

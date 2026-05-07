@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSFaceIDUsageDescription</key>
+	<string>GiveTrack uses Face ID to securely sign you in</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>GiveTrack needs your location to show nearby causes</string>
+	<key>CFBundleExecutable</key>
+	<string></string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>GiveTrack needs calendar access to schedule your donation reminders. We&apos;ll add your donation dates to your calendar so you never miss a contribution.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>GiveTrack needs full calendar access to create and manage events</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>GiveTrack needs your location to show nearby causes and impact centers on the map</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.widgetkit-extension</string>
+	</dict>
+</dict>
+</plist>

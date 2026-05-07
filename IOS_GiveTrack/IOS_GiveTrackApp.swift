@@ -1,17 +1,25 @@
-//
-//  IOS_GiveTrackApp.swift
-//  IOS_GiveTrack
-//
-//  Created by COBSCCOMP242P-058 on 2026-03-30.
-//
-
 import SwiftUI
+import FirebaseCore
+import UserNotifications
 
 @main
 struct IOS_GiveTrackApp: App {
+
+    @StateObject private var authVM = AuthViewModel()
+    @StateObject private var appVM  = AppViewModel.shared
+
+    init() {
+        FirebaseApp.configure()
+        
+        // Request notification permission
+        NotificationService.shared.requestPermission()
+    }
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(authVM)
+                .environmentObject(appVM)
         }
     }
 }
